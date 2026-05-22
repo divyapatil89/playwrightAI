@@ -1,0 +1,58 @@
+// {
+//   "servers": {
+//     "playwright": {
+//       "command": "npx",
+//       "args": [
+//         "@playwright/mcp@latest"
+//       ],
+//       "type": "stdio"
+//     },
+//     "playwright-test": {
+//       "type": "stdio",
+//       "command": "npx",
+//       "args": [
+//         "playwright",
+//         "run-test-mcp-server"
+//       ]
+//     },
+	
+
+
+//   },
+//   "inputs": []
+// }
+
+{
+  "servers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest"
+      ],
+      "type": "stdio"
+    },
+
+    "playwright-test": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "playwright",
+        "run-test-mcp-server"
+      ]
+    },
+
+    "github": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-github"
+      ],
+      "env": {
+        "GITHUB_TOKEN": "YOUR_GITHUB_TOKEN"
+      }
+    }
+  },
+
+  "inputs": []
+}
